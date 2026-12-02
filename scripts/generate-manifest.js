@@ -322,7 +322,7 @@ const SOCIALS = [
   {
     id: 'htb',
     label: 'HACK THE BOX',
-    handle: 'profile soon',
+    handle: 'mrudunXD',
     icon: () =>
       `<path fill="none" stroke="#9FEF00" stroke-width="1.4" stroke-linejoin="round" d="M8 1.3 13.8 4.6v6.8L8 14.7 2.2 11.4V4.6Z"/><path fill="none" stroke="#9FEF00" stroke-width="1.3" stroke-linejoin="round" d="M2.2 4.6 8 8l5.8-3.4M8 8v6.7"/>`,
   },

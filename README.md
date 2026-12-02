@@ -43,10 +43,12 @@
     </picture>
   </a>
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/social-htb-dark.svg">
-    <img src="assets/social-htb-light.svg" width="23%" alt="Hack The Box">
-  </picture>
+  <a href="https://profile.hackthebox.com/profile/01a1b4fc-907e-721f-945b-d78a2ef11081">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/social-htb-dark.svg">
+      <img src="assets/social-htb-light.svg" width="23%" alt="Hack The Box">
+    </picture>
+  </a>
 </p>
 
 <br>
