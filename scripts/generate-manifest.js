@@ -183,7 +183,7 @@ function renderManifest(stats, theme) {
       ${stackRow}
 
       <text x="24" y="310" class="mono key">ORG</text>
-      <text x="148" y="310" class="mono val">MIT-WPU (B.Tech CSE) · Dept. Head @ Ignisia Club</text>
+      <text x="148" y="310" class="mono val">MIT-WPU (Int. B.Tech CSE)</text>
 
       <text x="24" y="338" class="mono key">SIGNALS</text>
       <text x="148" y="338" class="mono val">${stats.repos} repos · ${stats.stars} stars · ${stats.followers} followers · since ${stats.since}</text>
@@ -260,7 +260,7 @@ function renderManifest(stats, theme) {
     <circle cx="0" cy="0" r="14" fill="${c.bg}" stroke="${c.line}" stroke-width="1.2" />
     <circle cx="0" cy="0" r="4" fill="#9FEF00" />
     <text x="0" y="-22" text-anchor="middle" class="mono node-lbl">SECURITY</text>
-    <text x="0" y="28" text-anchor="middle" class="mono node-sub">CTF // CISCO CEH</text>
+    <text x="0" y="28" text-anchor="middle" class="mono node-sub">CTF // APPSEC</text>
   </g>
 
   <!-- HUD Bottom Engineering Workflow Pipeline with Traveling Pulse -->
