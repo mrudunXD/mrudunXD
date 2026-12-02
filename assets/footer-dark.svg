@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="1000" height="44" role="img" aria-label="SEE ALSO mrudunXD on GitHub">
+  <title>SEE ALSO — mrudunXD</title>
+  <style>
+    .mono { font-family: 'Cascadia Mono','JetBrains Mono',Consolas,'SF Mono',monospace; font-size: 11px; letter-spacing: 2.2px; }
+    .rule { stroke: #262B36; stroke-width: 1; }
+    .sec { fill: #7D8DFF; font-weight: 700; }
+    .hi { fill: #E6EDF3; font-weight: 600; }
+    .muted { fill: #6E7681; }
+  </style>
+  <line class="rule" x1="0" y1="0.5" x2="1000" y2="0.5" />
+  <text x="0" y="26" class="mono sec">SEE ALSO</text>
+  <text x="118" y="26" class="mono hi">GITHUB.COM/MRUDUNXD</text>
+  <text x="974" y="26" text-anchor="end" class="mono muted">REPOSITORIES →</text>
+  <rect x="988" y="16" width="12" height="12" fill="#7D8DFF" />
+  <line class="rule" x1="0" y1="43.5" x2="1000" y2="43.5" />
+</svg>

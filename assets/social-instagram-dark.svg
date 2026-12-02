@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 54" width="230" height="54" role="img" aria-label="INSTAGRAM: @mrudunxs">
+  <title>INSTAGRAM</title>
+  <style>
+    .bg { fill: #0D1117; stroke: #262B36; stroke-width: 1; }
+    .mono { font-family: 'Cascadia Mono','JetBrains Mono',Consolas,'SF Mono',monospace; }
+    .lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 1.8px; fill: #E6EDF3; }
+    .sub { font-size: 10.5px; letter-spacing: 0.6px; fill: #6E7681; }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="229" height="53" rx="0" />
+  <svg x="16" y="16" width="22" height="22" viewBox="0 0 16 16"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="3.4" fill="none" stroke="#E4405F" stroke-width="1.4"/><circle cx="8" cy="8" r="2.9" fill="none" stroke="#E4405F" stroke-width="1.4"/><circle cx="11.7" cy="4.3" r=".9" fill="#E4405F"/></svg>
+  <text x="50" y="24" class="mono lbl">INSTAGRAM</text>
+  <text x="50" y="40" class="mono sub">@mrudunxs</text>
+</svg>
