@@ -186,7 +186,7 @@
   <!-- HUD Bottom Engineering Workflow Pipeline with Traveling Pulse -->
   <line class="rule" x1="0" y1="470" x2="1000" y2="470" />
   <text x="0" y="494" class="mono hdr">WORKFLOW // ENGINEERING LOOP</text>
-  <text x="1000" y="494" text-anchor="end" class="mono hdr">SYNCED 2026-12-11</text>
+  <text x="1000" y="494" text-anchor="end" class="mono hdr">SYNCED 2026-12-12</text>
 
   <line class="link" x1="24" y1="528" x2="976" y2="528" />
   <circle r="3.5" fill="#56D4DD">
