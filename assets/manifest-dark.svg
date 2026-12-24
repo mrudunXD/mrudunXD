@@ -106,7 +106,7 @@
       <text x="148" y="310" class="mono val">MIT-WPU (Int. B.Tech CSE)</text>
 
       <text x="24" y="338" class="mono key">SIGNALS</text>
-      <text x="148" y="338" class="mono val">9 repos · 8 stars · 18 followers · since 2021</text>
+      <text x="148" y="338" class="mono val">10 repos · 8 stars · 18 followers · since 2021</text>
 
       <text x="24" y="366" class="mono key">STATUS</text>
       <text x="148" y="366" class="mono val">ACTIVE // BUILDING &amp; EXPLORING</text>
@@ -186,7 +186,7 @@
   <!-- HUD Bottom Engineering Workflow Pipeline with Traveling Pulse -->
   <line class="rule" x1="0" y1="470" x2="1000" y2="470" />
   <text x="0" y="494" class="mono hdr">WORKFLOW // ENGINEERING LOOP</text>
-  <text x="1000" y="494" text-anchor="end" class="mono hdr">SYNCED 2026-12-23</text>
+  <text x="1000" y="494" text-anchor="end" class="mono hdr">SYNCED 2026-12-24</text>
 
   <line class="link" x1="24" y1="528" x2="976" y2="528" />
   <circle r="3.5" fill="#56D4DD">
